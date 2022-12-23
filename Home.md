@@ -26,3 +26,6 @@ Double click ELME.bat file or type:
 into the terminal.
 
 Of course if you'd like to use an older version you can find every release on the aforementioned page.
+
+## Next up:
+Take a [quick tour](https://github.com/AMIOL7/ELME/wiki/Quick-tour-of-the-software) of the application!
